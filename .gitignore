@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.streamlit/secrets.toml
+app_backup.py
+*.pdf
+chroma_db/
+document_conversation.txt
+.vscode/

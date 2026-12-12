@@ -12,6 +12,46 @@ Local multi-PDF question answering and analysis using retrieval-augmented genera
 - Explore document statistics and query response times in interactive charts.
 - Clear conversation or reset the workspace.
 
+## Application screenshots
+
+All examples use fictional business reports.
+
+### Welcome screen
+
+Workspace and local model configuration.
+
+![Welcome screen](01-welcome.png)
+
+### Multi-document processing
+
+Two fictional reports processed into three text chunks.
+
+![Multi-document processing](02-document-processing.png)
+
+### AI comparison and source citations
+
+Cross-document comparison with quarterly metrics and references.
+
+![AI comparison and source citations](03-ai-comparison.png)
+
+### Document analytics
+
+Word counts and page distribution.
+
+![Document analytics](04-document-analytics.png)
+
+### AI performance analytics
+
+Observed response times for two different queries.
+
+![AI performance analytics](05-performance-analytics.png)
+
+### Document preview
+
+Extracted text from a fictional business report.
+
+![Document preview](06-document-preview.png)
+
 ## Architecture
 
 ```mermaid
@@ -71,6 +111,8 @@ Open http://localhost:8501, upload text-based PDFs and ask a question. No paid m
 
 ## Testing and limitations
 
+In the fictional Q1/Q2 report demonstration, all five metric comparisons and growth calculations matched the expected values. The first answer cited only Q1 and mislabeled count units; the second answer cited both reports and corrected the units, but repeated the comparison table. Observed response times were 50.91 and 32.97 seconds (mean 41.94 seconds). These two queries are not a controlled benchmark or evidence of general accuracy.
+
 The application was exercised locally with single and multiple PDF uploads, questions, comparisons, analytics, conversation export and workspace reset. In one two-document trial, two different queries took 81.75 and 70.12 seconds; these are observations, not a controlled benchmark.
 
 - Source ID validation checks identifiers and attaches metadata; it does not establish factual entailment. Model answers can contain inaccuracies.
@@ -91,6 +133,12 @@ AI-Document-Assistant/
   requirements.txt
   .gitignore
   README.md
+  01-welcome.png
+  02-document-processing.png
+  03-ai-comparison.png
+  04-document-analytics.png
+  05-performance-analytics.png
+  06-document-preview.png
 ```
 
 ## Author
